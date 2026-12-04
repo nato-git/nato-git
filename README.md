@@ -6,8 +6,9 @@
 ![](https://img.shields.io/github/followers/nato-git?label=follow&logo=github&style=flat)
 
 <a href="mailto:sr.nato710@gmail.com">
-  <img src=Images/envelope-solid-full.svg alt="メール" width="24" height="24">
-</a> sr.nato@gmail.com
+    <img src=Images/envelope-solid-full.svg alt="メール" width="24" height="24">
+</a>
+sr.nato710@gmail.com　　
 
 ![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nato-git&theme=gruvbox)
 ![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nato-git&theme=gruvbox)
