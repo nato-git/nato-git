@@ -5,7 +5,7 @@
 ![](https://komarev.com/ghpvc/?username=nato-git&abbreviated=true)
 ![](https://img.shields.io/github/followers/nato-git?label=follow&logo=github&style=flat)
 
-[![](https://fontawesome.com/icons/classic/solid/envelope)](mailto:sr.nato710@gmail.com)
+[![](/Images/envelope-solid-full.svg)](mailto:sr.nato710@gmail.com)
 
 ![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nato-git&theme=gruvbox)
 ![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nato-git&theme=gruvbox)
